@@ -132,3 +132,67 @@ body {
         font-size: 24px;
     }
 }
+
+table {
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 500px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            border-radius: 8px;
+            overflow: hidden; /* Keeps border-radius crisp on headers */
+        }
+
+        caption {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1f2937;
+            margin-bottom: 12px;
+            text-align: left;
+        }
+
+        thead {
+            background-color: #2563eb;
+            color: #ffffff;
+        }
+
+        th, td {
+            padding: 14px 18px;
+            text-align: left;
+        }
+
+        th {
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 0.05em;
+        }
+
+        tbody tr {
+            border-bottom: 1px solid #e5e7eb;
+            transition: background-color 0.2s ease;
+        }
+
+        /* Remove border on the last row
+        tbody tr:last-of-type {
+            border-bottom: none;
+        } */
+
+        /* Subtle alternating row color */
+        tbody tr:nth-of-type(even) {
+            background-color: #f9fafb;
+        }
+
+        /* Row hover highlight */
+        tbody tr:hover {
+            background-color: #eff6ff;
+        }
+
+        /* Styling specifically for the "Absent" cell */
+        td[colspan="2"] {
+            text-align: center;
+            color: #dc2626;
+            font-style: italic;
+            font-weight: 500;
+            background-color: #fef2f2;
+        }
